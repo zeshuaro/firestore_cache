@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   flutter-package:
-    uses: zeshuaro/github-actions-workflows/.github/workflows/flutter-package.yml@6e1bdce371dc6583d25c4a8acaa89543d146f194 # main
+    uses: zeshuaro/github-actions-workflows/.github/workflows/flutter-package.yml@f2541a1d98142e374a1cc1a137146a406c57304e # main
     with:
       release: ${{ (github.ref == 'refs/heads/main') && (contains(fromJSON('["workflow_dispatch", "schedule"]'), github.event_name)) }}
     secrets:
