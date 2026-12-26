@@ -2693,10 +2693,10 @@ safe-buffer@^5.0.1, safe-buffer@~5.1.0, safe-buffer@~5.1.1:
   resolved "https://registry.yarnpkg.com/safer-buffer/-/safer-buffer-2.1.2.tgz#44fa161b0187b9549dd84bb91802f9bd8385cd6a"
   integrity sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==
 
-semantic-release-pub@0.13.12:
-  version "0.13.12"
-  resolved "https://registry.yarnpkg.com/semantic-release-pub/-/semantic-release-pub-0.13.12.tgz#ed7e807897d95ba43ac6ace0f116af704e153912"
-  integrity sha512-FJROJcz+2qjkhrbAds5HthpzRDYIG83QgI82ZZtFyOx5wXldULpc//rIsEchfa6oaurpY70WmI5VgB6Nv4KFLQ==
+semantic-release-pub@0.13.13:
+  version "0.13.13"
+  resolved "https://registry.yarnpkg.com/semantic-release-pub/-/semantic-release-pub-0.13.13.tgz#7d354f0cc48b396a78f7b7ddc0e28bb28bfe0210"
+  integrity sha512-h640ZHMzXkWV4eZVtCdUJeuIAxP5GLqkGtJYQx/eQSJwR+dlC0aLVb/8hF0Br8JSBQWM3C1zpFLrroSVMMyvDQ==
   dependencies:
     "@actions/core" "^3.0.1"
     "@semantic-release/error" "^4.0.0"
